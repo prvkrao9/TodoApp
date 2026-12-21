@@ -1,7 +1,10 @@
+import os
+from dotenv import load_dotenv
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker,  DeclarativeBase
 
-SQLALCHEMY_DATABASE_URL = "sqlite:///./todosapp.db"
+load_dotenv()
+SQLALCHEMY_DATABASE_URL = os.getenv("DATABASE_URL")
 # SQLALCHEMY_DATABASE_URL = "postgresql+psycopg2://postgres:1234@localhost/TodoAppDB"
 # SQLALCHEMY_DATABASE_URL = "mysql+pymysql://root:1234@127.0.0.1:3306/TodoAppDB"
 
