@@ -1,0 +1,26 @@
+#/project1env/
+#/TodoApp/.venv/
+#/TodoApp/.idea
+#/testdb.db
+#/todosapp.db
+#/.idea
+# Virtual environments
+.venv/
+venv/
+env/
+project1env/
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Databases
+*.db
+
+# Secrets
+.env
