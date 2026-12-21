@@ -1,6 +1,6 @@
 import os
+from dotenv import load_dotenv
 from datetime import timedelta, datetime,timezone
-
 from typing import Annotated
 
 from fastapi import APIRouter, status, Depends, HTTPException,Request
@@ -21,7 +21,8 @@ oauth2_bearer = OAuth2PasswordBearer(tokenUrl="auth/token")
 
 db_dependency= Annotated[Session,Depends(get_db)]
 
-SECRET_KEY = "SUPERSECRETKEY"
+load_dotenv()
+SECRET_KEY = os.environ["SECRET_KEY"]
 ALGORITHM = "HS256"
 
 
